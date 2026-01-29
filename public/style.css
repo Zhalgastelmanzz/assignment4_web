@@ -1,13 +1,13 @@
 :root{
-  --bg: #dfeee0;
-  --card: #f7fbf7;
-  --text: #1f2a22;
-  --muted: #5a6b5f;
+  --bg: #4b9dee;
+  --card: #f7f8fb;
+  --text: #221f2a;
+  --muted: #070ab6;
 
-  --green: #3aa84b;
-  --green-2: #2f9c41;
+  --green: #1708de;
+  --green-2: #5b81fc;
 
-  --border: #bfe3bf;
+  --border: #b1bfea;
   --shadow: 0 18px 45px rgba(0,0,0,.10);
 }
 
@@ -17,7 +17,7 @@ body{
   margin: 0;
   font-family: Arial, sans-serif;
   color: var(--text);
-  background: radial-gradient(1200px 600px at 50% 0%, #eff8ef 0%, var(--bg) 55%, #d6ead7 100%);
+  background: radial-gradient(1200px 600px at 50% 0%, #eff8ef 0%, var(--bg) 55%, #2c9fe7 100%);
 }
 
 .page{
@@ -29,7 +29,7 @@ body{
 
 .card{
   width: min(760px, 95vw);
-  background: linear-gradient(#fbfefb, var(--card));
+  background: linear-gradient(#67c0e0, var(--card));
   border-radius: 28px;
   box-shadow: var(--shadow);
   padding: 34px 34px 26px;
@@ -59,14 +59,14 @@ select, input[type="date"]{
   font-size: 16px;
   border-radius: 14px;
   border: 2px solid var(--border);
-  background: #f4fbf4;
+  background: #caddf9;
   outline: none;
 }
 
 select:focus, input[type="date"]:focus{
   border-color: var(--green);
-  box-shadow: 0 0 0 4px rgba(58,168,75,.15);
-  background: #f8fef8;
+  box-shadow: 0 0 0 4px rgba(121, 121, 245, 0.15);
+  background: #cae3f7;
 }
 
 .hint{
@@ -85,8 +85,8 @@ select:focus, input[type="date"]:focus{
   font-size: 20px;
   font-weight: 800;
   color: white;
-  background: linear-gradient(180deg, #43b755 0%, var(--green-2) 100%);
-  box-shadow: 0 16px 28px rgba(58,168,75,.25);
+  background: linear-gradient(180deg, #a9caf8 0%, var(--green-2) 100%);
+  box-shadow: 0 16px 28px rgba(52, 34, 247, 0.25);
 }
 
 .btn:hover{ filter: brightness(0.98); }
@@ -100,7 +100,7 @@ select:focus, input[type="date"]:focus{
   border: 1px solid rgba(0,0,0,.06);
   box-shadow: 0 10px 22px rgba(0,0,0,.06);
   min-height: 56px;
-  color: #203126;
+  color: #120f3c;
 }
 
 .stats .row{
@@ -138,7 +138,7 @@ select:focus, input[type="date"]:focus{
 }
 
 .message.success {
-  background: #f2fbf3;
+  background: #85bdf8;
   color: #145c2a;
   border: 1px solid #bfe3bf;
 }
